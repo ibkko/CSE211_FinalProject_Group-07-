@@ -1,0 +1,152 @@
+<!-- CSE211_FinalProject_group[07]_AboutPage -->
+<!DOCTYPE html>
+<!--
+STUDENT ASSIGNMENT: MARWAN MOHAMED 
+Task: Create about.html page, embedded media, footer section
+Deliverables: About page layout, typography styling, box-shadow effects
+Date: January 2, 2026
+
+AI Usage Declaration:
+This HTML file was developed with assistance from Claude AI (Anthropic) for:
+- Understanding semantic structure for about/informational pages
+- Learning about proper content organization
+- Guidance on embedded media elements
+- Explanations of definition lists and article elements
+
+All code has been written, tested, and understood by the student.
+Student can explain every line of code and implementation decisions.
+-->
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <!-- ========== META TAGS ========== -->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description"
+        content="Learn about EduConnect - your trusted platform for educational event management, workshops, seminars, and conferences">
+    <meta name="keywords" content="about educonnect, mission, vision, educational events, learning platform">
+    <meta name="author" content="Oday Ashraf">
+    <title>About Us - EduConnect</title>
+
+    <!-- ========== EXTERNAL CSS ========== -->
+    <link rel="stylesheet" href="css/about.css">
+</head>
+
+<body>
+    <!-- ========== HEADER SECTION ========== -->
+    <header>
+        <div class="logo">
+            <a href="../index.html" title="Go to Home Page">
+                <img src="images/logo.png" alt="EduConnect Logo" class="logo-img">
+                <h1>EduConnect</h1>
+            </a>
+        </div>
+        <p class="tagline">Empowering Learning Through Events</p>
+
+        <!-- ========== PRIMARY NAVIGATION ========== -->
+        <nav id="main-navigation">
+            <ul>
+                <li><a href="../index.html">Home</a></li>
+                <li><a href="events.html">Events</a></li>
+                <li><a href="about.html" class="active">About Us</a></li>
+                <li><a href="registration.html">Registration</a></li>
+                <li><a href="budget-calculator.html">Budget Calculator</a></li>
+                <li><a href="contact.html">Contact Me</a></li>
+                <li><a href="#" target="_blank">University Page</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- ========== BREADCRUMB NAVIGATION ========== -->
+    <nav aria-label="breadcrumb" class="breadcrumb">
+        <ul>
+            <li><a href="index.html">Home</a></li>
+            <li>About Us</li>
+        </ul>
+    </nav>
+
+    <!-- ========== MAIN CONTENT SECTION ========== -->
+    <main>
+        <header>
+            <h2>About EduConnect</h2>
+            <p>Connecting students with transformative educational experiences</p>
+        </header>
+
+        <!-- ========== INTRODUCTION ========== -->
+        <section class="introduction">
+            <h3 class="sr-only">Introduction</h3>
+            <article>
+                <h3>Who We Are</h3>
+                <p>EduConnect is a premier educational event management platform...</p>
+            </article>
+        </section>
+
+        <!-- ========== MISSION & VISION ========== -->
+        <section class="mission-vision">
+            <h3 class="sr-only">Mission and Vision</h3>
+
+            <article>
+                <h3>Our Mission</h3>
+                <p>To empower learners...</p>
+            </article>
+
+            <article>
+                <h3>Our Vision</h3>
+                <p>To become the world's most trusted platform...</p>
+            </article>
+        </section>
+
+        <!-- ========== MEDIA ========== -->
+        <section class="media-section">
+            <h3>See EduConnect in Action</h3>
+            <figure>
+                <video controls muted>
+                    <source src="videos/Galala_University.mp4" type="video/mp4">
+                    Your browser does not support the video tag.
+                </video>
+                <figcaption>Introduction to EduConnect</figcaption>
+            </figure>
+        </section>
+
+        <!-- ========== TESTIMONIALS ========== -->
+        <section class="testimonials">
+            <h3>What Our Users Say</h3>
+
+            <article class="testimonial">
+                <h4 class="sr-only">User Testimonial</h4>
+                <blockquote>
+                    <p>"EduConnect has been instrumental in my professional development."</p>
+                </blockquote>
+            </article>
+
+            <article class="testimonial">
+                <h4 class="sr-only">User Testimonial</h4>
+                <blockquote>
+                    <p>"The budget calculator helped me plan my conference attendance."</p>
+                </blockquote>
+            </article>
+
+            <article class="testimonial">
+                <h4 class="sr-only">User Testimonial</h4>
+                <blockquote>
+                    <p>"The registration process is seamless."</p>
+                </blockquote>
+            </article>
+        </section>
+    </main>
+
+    <!-- ========== FOOTER ========== -->
+    <footer>
+        <div class="footer-content">
+            <section>
+                <h4>Quick Links</h4>
+                <ul>
+                    <li><a href="about.html">About Us</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                </ul>
+            </section>
+        </div>
+    </footer>
+</body>
+
+</html>

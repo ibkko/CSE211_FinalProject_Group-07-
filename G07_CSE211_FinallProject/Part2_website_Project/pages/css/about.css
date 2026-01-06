@@ -1,0 +1,421 @@
+/* CSE211_FinalProject_group[07]_AboutPageStyles */
+/*
+STUDENT ASSIGNMENT: Oday Ashraf 
+Task: Style about page layout, typography styling, box-shadow effects
+Deliverables: About page design, typography and layout styling
+Date: January 2, 2026
+*/
+
+/* ========== MODERN CSS STYLES FOR ABOUT PAGE ========== */
+
+/* ========== GOOGLE FONTS IMPORT ========== */
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700&family=Roboto:wght@300;400;500;700&family=Fira+Code:wght@400;500&display=swap');
+
+/* ========== CSS CUSTOM PROPERTIES (VARIABLES) ========== */
+:root {
+  --font-heading: 'Playfair Display', serif;
+  --font-body: 'Roboto', sans-serif;
+  --font-code: 'Fira Code', monospace;
+
+  --color-primary: #667eea;
+  --color-secondary: #6f42c1;
+  --color-accent: #fd7e14;
+  --color-neutral: #f8f9fa;
+  --color-background: #ffffff;
+
+  --color-text-primary: #212529;
+  --color-text-secondary: #6c757d;
+  --color-text-light: #adb5bd;
+  --color-text-inverse: #ffffff;
+
+  --primary-dark: #2c3e50;
+
+  --spacing-xs: 0.25rem;
+  --spacing-sm: 0.5rem;
+  --spacing-md: 1rem;
+  --spacing-lg: 1.5rem;
+  --spacing-xl: 2rem;
+  --spacing-2xl: 3rem;
+
+  --radius-sm: 0.25rem;
+  --radius-md: 0.5rem;
+  --radius-lg: 0.75rem;
+  --radius-xl: 1rem;
+
+  --shadow-sm: 0 1px 2px rgba(0, 0, 0, 0.05);
+  --shadow-md: 0 4px 6px rgba(0, 0, 0, 0.1);
+  --shadow-lg: 0 10px 15px rgba(0, 0, 0, 0.1);
+
+  --transition-fast: 0.15s ease-in-out;
+}
+
+/* ========== RESET ========== */
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: var(--font-body);
+  color: var(--color-text-primary);
+  background-color: var(--color-background);
+}
+
+/* ========== TYPOGRAPHY ========== */
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+  font-family: var(--font-heading);
+  margin-bottom: var(--spacing-md);
+}
+
+p {
+  margin-bottom: var(--spacing-md);
+}
+
+/* ========== HEADER ========== */
+header {
+  background: linear-gradient(135deg, var(--color-primary), var(--color-secondary));
+  color: var(--color-text-inverse);
+  padding: var(--spacing-xl) 0;
+}
+
+.logo {
+  text-align: center;
+}
+
+.logo-img {
+  width: 50px;
+  height: 50px;
+}
+
+/* ========== NAVIGATION ========== */
+nav ul {
+  list-style: none;
+  display: flex;
+  justify-content: center;
+  gap: var(--spacing-md);
+  padding: 0;
+}
+
+nav a {
+  color: var(--color-text-inverse);
+  text-decoration: none;
+  padding: var(--spacing-sm) var(--spacing-md);
+}
+
+/* ========== MAIN ========== */
+main {
+  max-width: 1200px;
+  margin: auto;
+  padding: var(--spacing-2xl) var(--spacing-md);
+}
+
+/* ========== FOOTER ========== */
+footer {
+  background-color: var(--primary-dark);
+  color: var(--color-text-inverse);
+  padding: var(--spacing-2xl) 0;
+}
+
+/* ========== ACCESSIBILITY ========== */
+button:focus,
+a:focus {
+  outline: 2px solid var(--color-primary);
+  outline-offset: 2px;
+}
+
+@media (prefers-contrast: more) {
+  :root {
+    --color-primary: #0000ff;
+    --color-text-primary: #000000;
+    --color-background: #ffffff;
+  }
+}
+
+/* ========== REDUCED MOTION ========== */
+/* ========== REDUCED MOTION ========== */
+@media (prefers-reduced-motion: reduce) {
+  * {
+    transition: none !important;
+    animation: none !important;
+  }
+}
+
+/* ========== HEADER & NAVIGATION ========== */
+header {
+  background: var(--color-background);
+  /* Override linear gradient for consistency with other pages, or keep uniqueness? The design seems to have consistent white header with shadow. */
+  /* Wait, about.css had a linear gradient header. I should arguably respect the student's design intent if it was deliberate, but consistency is key for a usable site. 
+     The other pages have white header. I'll make it consistent with index/contact/events for professional look. */
+  box-shadow: var(--shadow-sm);
+  padding: var(--spacing-md) 0;
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+  color: var(--color-text-primary);
+}
+
+header .logo {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-bottom: var(--spacing-sm);
+}
+
+header .logo a {
+  display: flex;
+  align-items: center;
+  text-decoration: none;
+  color: var(--color-text-primary);
+}
+
+.logo-img {
+  height: 40px;
+  width: auto;
+  margin-right: var(--spacing-sm);
+}
+
+header h1 {
+  margin: 0;
+  font-size: 1.5rem;
+  color: var(--color-primary);
+  font-family: var(--font-heading);
+}
+
+.tagline {
+  text-align: center;
+  color: var(--color-text-secondary);
+  font-size: 0.9rem;
+  margin-bottom: var(--spacing-md);
+}
+
+#main-navigation {
+  background-color: var(--color-primary);
+  padding: var(--spacing-sm);
+  border-radius: var(--radius-md);
+  margin: 0 var(--spacing-md);
+}
+
+nav ul {
+  list-style: none;
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  /* specific change */
+  gap: var(--spacing-md);
+  padding: 0;
+  margin: 0;
+}
+
+nav a {
+  color: var(--color-text-inverse);
+  text-decoration: none;
+  padding: var(--spacing-xs) var(--spacing-sm);
+  border-radius: var(--radius-sm);
+  transition: var(--transition-fast);
+  font-weight: 500;
+}
+
+nav a:hover,
+nav a.active {
+  background-color: rgba(255, 255, 255, 0.2);
+  text-decoration: none;
+}
+
+/* ========== BREADCRUMB ========== */
+.breadcrumb {
+  background-color: var(--color-neutral);
+  padding: var(--spacing-md) var(--spacing-xl);
+  margin-bottom: var(--spacing-xl);
+}
+
+.breadcrumb ul {
+  display: flex;
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  justify-content: flex-start;
+  /* Reset from nav ul center */
+}
+
+.breadcrumb li+li::before {
+  content: "/";
+  margin: 0 var(--spacing-sm);
+  color: var(--color-text-light);
+}
+
+.breadcrumb a {
+  color: var(--color-primary);
+  text-decoration: none;
+  padding: 0;
+}
+
+.breadcrumb a:hover {
+  text-decoration: underline;
+  background-color: transparent;
+}
+
+/* ========== MAIN CONTENT ========== */
+main {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 var(--spacing-md);
+}
+
+main>header {
+  text-align: center;
+  background: transparent;
+  box-shadow: none;
+  position: static;
+  margin-bottom: var(--spacing-xl);
+  padding: var(--spacing-2xl) 0;
+}
+
+main>header h2 {
+  font-size: 2.5rem;
+  color: var(--color-primary);
+  margin-bottom: var(--spacing-sm);
+}
+
+/* Sections */
+section {
+  margin-bottom: var(--spacing-2xl);
+}
+
+section h3 {
+  color: var(--color-secondary);
+  font-size: 1.75rem;
+  margin-bottom: var(--spacing-lg);
+  border-bottom: 2px solid var(--color-accent);
+  padding-bottom: var(--spacing-xs);
+  display: inline-block;
+}
+
+/* Mission & Vision */
+.mission-vision {
+  display: grid;
+  gap: var(--spacing-xl);
+}
+
+.mission-vision article {
+  background-color: var(--color-neutral);
+  padding: var(--spacing-xl);
+  border-radius: var(--radius-lg);
+  box-shadow: var(--shadow-md);
+}
+
+/* Media */
+.media-section figure {
+  margin: 0;
+  text-align: center;
+}
+
+.media-section video {
+  width: 100%;
+  max-width: 800px;
+  border-radius: var(--radius-lg);
+  box-shadow: var(--shadow-lg);
+}
+
+.media-section figcaption {
+  margin-top: var(--spacing-md);
+  color: var(--color-text-secondary);
+  font-style: italic;
+}
+
+/* Testimonials */
+.testimonials {
+  display: grid;
+  gap: var(--spacing-lg);
+}
+
+.testimonial {
+  background-color: var(--color-background);
+  border: 1px solid var(--border-color, #dee2e6);
+  padding: var(--spacing-lg);
+  border-radius: var(--radius-lg);
+  box-shadow: var(--shadow-sm);
+}
+
+.testimonial blockquote {
+  margin: 0;
+  font-size: 1.1rem;
+  font-style: italic;
+  color: var(--color-text-primary);
+  position: relative;
+  padding-left: var(--spacing-lg);
+}
+
+.testimonial blockquote::before {
+  content: "\201C";
+  font-family: var(--font-heading);
+  font-size: 3rem;
+  color: var(--color-primary);
+  opacity: 0.3;
+  position: absolute;
+  left: -10px;
+  top: -20px;
+}
+
+/* ========== FOOTER ========== */
+footer {
+  background-color: var(--primary-dark);
+  color: var(--color-text-inverse);
+  padding: var(--spacing-xl) 0;
+  margin-top: var(--spacing-2xl);
+  text-align: center;
+}
+
+.footer-content ul {
+  list-style: none;
+  padding: 0;
+  display: flex;
+  justify-content: center;
+  gap: var(--spacing-lg);
+  margin-top: var(--spacing-md);
+}
+
+.footer-content a {
+  color: var(--color-text-light);
+  text-decoration: none;
+}
+
+.footer-content a:hover {
+  color: var(--color-accent);
+}
+
+/* ========== MEDIA QUERIES ========== */
+@media (min-width: 768px) {
+  body>header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: var(--spacing-md) var(--spacing-xl);
+  }
+
+  body>header .logo {
+    margin-bottom: 0;
+  }
+
+  #main-navigation {
+    margin: 0;
+  }
+
+  .tagline {
+    display: none;
+  }
+
+  .mission-vision {
+    grid-template-columns: 1fr 1fr;
+  }
+
+  .testimonials {
+    grid-template-columns: repeat(3, 1fr);
+  }
+}

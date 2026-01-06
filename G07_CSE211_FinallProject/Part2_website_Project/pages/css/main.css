@@ -1,0 +1,41 @@
+/* ===== Global Styles ===== */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f4f4f4;
+    color: #333;
+    background-color: red;
+
+
+}
+
+/* ===== Links ===== */
+a {
+    text-decoration: none;
+    color: inherit;
+}
+
+/* ===== Header / Navbar ===== */
+header {
+    background-color: #222;
+    padding: 15px;
+}
+
+nav a {
+    color: white;
+    margin-right: 15px;
+}
+
+/* ===== Footer ===== */
+footer {
+    background-color: #222;
+    color: white;
+    text-align: center;
+    padding: 10px;
+}

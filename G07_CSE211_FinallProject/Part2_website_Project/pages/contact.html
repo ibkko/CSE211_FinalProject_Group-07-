@@ -1,0 +1,157 @@
+<!-- CSE211_FinalProject_group[07]_ContactPage -->
+<!DOCTYPE html>
+<!--
+STUDENT ASSIGNMENT: Oday Ashraf 
+Task: Create contact.html page, contact information, embedded media
+Deliverables: Contact page layout, social media links, footer styling
+Date: January 2, 2026
+
+AI Usage Declaration:
+This HTML file was developed with assistance from Claude AI (Anthropic) for:
+- Understanding the address element for contact information
+- Learning about proper semantic markup for contact pages
+- Guidance on social media links and external resources
+- Explanations of figure and time elements
+
+All code has been written, tested, and understood by the student.
+Student can explain every line of code and implementation decisions.
+-->
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <!-- ========== META TAGS ========== -->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Contact EduConnect for support, questions, or event information">
+    <meta name="keywords" content="contact, support, help, email, phone, social media">
+    <meta name="author" content="Oday Ashraf">
+    <title>Contact Me - EduConnect</title>
+
+    <!-- ========== EXTERNAL CSS ========== -->
+    <link rel="stylesheet" href="css/contact.css">
+</head>
+
+<body>
+    <!-- ========== HEADER SECTION ========== -->
+    <header>
+        <div class="logo">
+            <a href="../index.html" title="Go to Home Page">
+                <img src="images/logo.png" alt="EduConnect Logo" class="logo-img">
+                <h1>EduConnect</h1>
+            </a>
+        </div>
+        <p class="tagline">Empowering Learning Through Events</p>
+
+        <!-- ========== PRIMARY NAVIGATION ========== -->
+        <nav id="main-navigation">
+            <ul>
+                <li><a href="../index.html">Home</a></li>
+                <li><a href="events.html">Events</a></li>
+                <li><a href="about.html">About Us</a></li>
+                <li><a href="registration.html">Registration</a></li>
+                <li><a href="budget-calculator.html">Budget Calculator</a></li>
+                <li><a href="contact.html" class="active">Contact Me</a></li>
+                <li><a href="#" target="_blank">University Page</a></li>
+            </ul>
+        </nav>
+    </header>
+    <!-- ========== END HEADER ========== -->
+
+    <!-- ========== BREADCRUMB NAVIGATION ========== -->
+    <nav aria-label="breadcrumb" class="breadcrumb">
+        <ul>
+            <li><a href="../index.html">Home</a></li>
+            <li>Contact Me</li>
+        </ul>
+    </nav>
+
+    <!-- ========== MAIN CONTENT SECTION ========== -->
+    <main>
+        <header>
+            <h2>Contact Information</h2>
+            <p>Have questions about our educational events? We're here to help.</p>
+        </header>
+
+        <div class="contact-container">
+            <section class="contact-details">
+                <h3>Get in Touch</h3>
+            </section>
+
+            <aside class="social-media-section">
+                <h3>Connect With Us</h3>
+            </aside>
+        </div>
+
+        <!-- ========== CONTACT TEAM ========== -->
+        <section class="contact-team">
+            <h3>Meet Our Team</h3>
+
+            <article class="team-member">
+                <h4 class="sr-only">Team Member</h4>
+                <figure>
+                    <img src="images/sara.png" alt="Sarah Kim - Director of Events">
+                    <figcaption>Sarah Kim</figcaption>
+                </figure>
+                <dl>
+                    <dt>Position:</dt>
+                    <dd>Director of Events</dd>
+                    <dt>Email:</dt>
+                    <dd><a href="mailto:s.kim@educonnect.com">s.kim@educonnect.com</a></dd>
+                </dl>
+            </article>
+
+            <article class="team-member">
+                <h4 class="sr-only">Team Member</h4>
+                <figure>
+                    <img src="images/micheal.png" alt="Michael Patel - Registration Coordinator">
+                    <figcaption>Michael Patel</figcaption>
+                </figure>
+                <dl>
+                    <dt>Position:</dt>
+                    <dd>Registration Coordinator</dd>
+                    <dt>Email:</dt>
+                    <dd><a href="mailto:m.patel@educonnect.com">m.patel@educonnect.com</a></dd>
+                </dl>
+            </article>
+
+            <article class="team-member">
+                <h4 class="sr-only">Team Member</h4>
+                <figure>
+                    <img src="images/jennefir.png" alt="Jennifer Rodriguez - Customer Support Lead">
+                    <figcaption>Jennifer Rodriguez</figcaption>
+                </figure>
+                <dl>
+                    <dt>Position:</dt>
+                    <dd>Customer Support Lead</dd>
+                    <dt>Email:</dt>
+                    <dd><a href="mailto:j.rodriguez@educonnect.com">j.rodriguez@educonnect.com</a></dd>
+                </dl>
+            </article>
+        </section>
+
+        <section class="feedback-section">
+            <h3>We Value Your Feedback</h3>
+        </section>
+
+        <section class="emergency-contact">
+            <h3>Emergency Contact During Events</h3>
+        </section>
+    </main>
+
+    <!-- ========== FOOTER SECTION ========== -->
+    <footer>
+        <div class="footer-content">
+            <section>
+                <h4>Quick Links</h4>
+                <ul>
+                    <li><a href="about.html">About Us</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                </ul>
+            </section>
+        </div>
+    </footer>
+
+    <script src="scripts/contact.js"></script>
+</body>
+
+</html>

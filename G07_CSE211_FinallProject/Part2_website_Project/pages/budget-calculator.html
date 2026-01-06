@@ -1,0 +1,359 @@
+<!-- CSE211_FinalProject_group[07]_BudgetCalculatorPage -->
+<!DOCTYPE html>
+<!--
+STUDENT ASSIGNMENT: Youssef Wael 
+Task: Create budget-calculator.html structure, calculator input fields, result display
+Deliverables: Budget calculator interface, dynamic cost calculations
+Date: January 2, 2026
+
+AI Usage Declaration:
+This HTML file was developed with assistance from Claude AI (Anthropic) for:
+- Understanding form structure for calculator inputs
+- Learning about number input validation
+- Guidance on result display sections
+- Explanations of proper semantic markup for calculators
+- Code structure organization and commenting standards
+
+All code has been written, tested, and understood by the student.
+Student can explain every line of code and implementation decisions.
+-->
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <!-- ========== META TAGS ========== -->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description"
+        content="Calculate your total event attendance costs including tickets, travel, accommodation, and meals">
+    <meta name="keywords" content="budget calculator, event costs, travel expenses, accommodation calculator">
+    <meta name="author" content="Youssef Wael">
+    <title>Budget Calculator - EduConnect</title>
+
+    <!-- ========== EXTERNAL CSS ========== -->
+    <link rel="stylesheet" href="css/budget-calculator.css">
+</head>
+
+<body>
+    <!-- ========== HEADER SECTION ========== -->
+    <header>
+        <div class="logo">
+            <a href="../index.html" title="Go to Home Page">
+                <img src="images/logo.png" alt="EduConnect Logo" class="logo-img">
+                <h1>EduConnect</h1>
+            </a>
+        </div>
+        <p class="tagline">Empowering Learning Through Events</p>
+
+        <!-- ========== PRIMARY NAVIGATION ========== -->
+        <nav id="main-navigation">
+            <ul>
+                <li><a href="../index.html">Home</a></li>
+                <li><a href="events.html">Events</a></li>
+                <li><a href="about.html">About Us</a></li>
+                <li><a href="registration.html">Registration</a></li>
+                <li><a href="budget-calculator.html" class="active">Budget Calculator</a></li>
+                <li><a href="contact.html">Contact Me</a></li>
+                <li><a href="#" target="_blank">University Page</a></li>
+
+            </ul>
+        </nav>
+    </header>
+    <!-- ========== END HEADER ========== -->
+
+    <!-- ========== BREADCRUMB NAVIGATION ========== -->
+    <nav aria-label="breadcrumb" class="breadcrumb">
+        <ul>
+            <li><a href="../index.html" title="Go to Home Page">Home</a></li>
+            <li>Budget Calculator</li>
+        </ul>
+    </nav>
+    <!-- ========== END BREADCRUMB ========== -->
+
+    <!-- ========== MAIN CONTENT SECTION ========== -->
+    <main>
+        <header>
+            <h2>Event Budget Calculator</h2>
+            <p>Plan your event attendance budget by calculating total costs including tickets, travel, accommodation,
+                and meals. Enter your estimated costs below.</p>
+        </header>
+
+        <div class="calculator-container">
+            <!-- ========== CALCULATOR FORM ========== -->
+            <section class="calculator-form">
+                <h3>Enter Your Estimated Costs</h3>
+
+                <form id="budgetCalculatorForm">
+                    <!-- Event Ticket Cost -->
+                    <fieldset>
+                        <legend>Event Registration Costs</legend>
+
+                        <div class="form-group">
+                            <label for="ticketPrice">Event Ticket Price ($):</label>
+                            <input type="number" id="ticketPrice" name="ticketPrice" min="0" max="10000" step="1"
+                                value="0" placeholder="150" aria-describedby="ticketHelp">
+                            <span class="help-text" id="ticketHelp">Base ticket price for the event</span>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="numberOfTickets">Number of Tickets:</label>
+                            <input type="number" id="numberOfTickets" name="numberOfTickets" min="1" max="10" step="1"
+                                value="1" aria-describedby="ticketsHelp">
+                            <span class="help-text" id="ticketsHelp">How many people are attending?</span>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="courseMaterials">Course Materials ($):</label>
+                            <input type="number" id="courseMaterials" name="courseMaterials" min="0" max="500" step="1"
+                                value="0" placeholder="25" aria-describedby="materialsHelp">
+                            <span class="help-text" id="materialsHelp">Optional course materials package</span>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="certificate">Certificate Fee ($):</label>
+                            <input type="number" id="certificate" name="certificate" min="0" max="200" step="1"
+                                value="0" placeholder="50" aria-describedby="certificateHelp">
+                            <span class="help-text" id="certificateHelp">Completion certificate cost</span>
+                        </div>
+                    </fieldset>
+
+                    <!-- Travel Costs -->
+                    <fieldset>
+                        <legend>Travel Expenses</legend>
+
+                        <div class="form-group">
+                            <label for="transportation">Transportation ($):</label>
+                            <input type="number" id="transportation" name="transportation" min="0" max="5000" step="1"
+                                value="0" placeholder="200" aria-describedby="transportHelp">
+                            <span class="help-text" id="transportHelp">Flight, train, bus, or gas costs</span>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="localTransport">Local Transportation ($):</label>
+                            <input type="number" id="localTransport" name="localTransport" min="0" max="500" step="1"
+                                value="0" placeholder="50" aria-describedby="localHelp">
+                            <span class="help-text" id="localHelp">Taxi, uber, parking, or public transit</span>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="parkingFees">Parking Fees ($):</label>
+                            <input type="number" id="parkingFees" name="parkingFees" min="0" max="200" step="1"
+                                value="0" placeholder="20" aria-describedby="parkingHelp">
+                            <span class="help-text" id="parkingHelp">Daily or total parking costs</span>
+                        </div>
+                    </fieldset>
+
+                    <!-- Accommodation -->
+                    <fieldset>
+                        <legend>Accommodation</legend>
+
+                        <div class="form-group">
+                            <label for="hotelPerNight">Hotel Per Night ($):</label>
+                            <input type="number" id="hotelPerNight" name="hotelPerNight" min="0" max="1000" step="1"
+                                value="0" placeholder="120" aria-describedby="hotelHelp">
+                            <span class="help-text" id="hotelHelp">Cost per night for accommodation</span>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="numberOfNights">Number of Nights:</label>
+                            <input type="number" id="numberOfNights" name="numberOfNights" min="0" max="30" step="1"
+                                value="0" aria-describedby="nightsHelp">
+                            <span class="help-text" id="nightsHelp">How many nights will you stay?</span>
+                        </div>
+                    </fieldset>
+
+                    <!-- Meals -->
+                    <fieldset>
+                        <legend>Meals and Food</legend>
+
+                        <div class="form-group">
+                            <label for="mealsPerDay">Meals Per Day ($):</label>
+                            <input type="number" id="mealsPerDay" name="mealsPerDay" min="0" max="300" step="1"
+                                value="0" placeholder="50" aria-describedby="mealsHelp">
+                            <span class="help-text" id="mealsHelp">Average cost for meals per day</span>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="numberOfDays">Number of Days:</label>
+                            <input type="number" id="numberOfDays" name="numberOfDays" min="0" max="30" step="1"
+                                value="0" aria-describedby="daysHelp">
+                            <span class="help-text" id="daysHelp">Duration of the event</span>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="cateringLunch">Catered Lunch ($):</label>
+                            <input type="number" id="cateringLunch" name="cateringLunch" min="0" max="500" step="1"
+                                value="0" placeholder="15" aria-describedby="lunchHelp">
+                            <span class="help-text" id="lunchHelp">Optional catered lunch per day</span>
+                        </div>
+                    </fieldset>
+
+                    <!-- Miscellaneous -->
+                    <fieldset>
+                        <legend>Additional Expenses</legend>
+
+                        <div class="form-group">
+                            <label for="miscellaneous">Miscellaneous ($):</label>
+                            <input type="number" id="miscellaneous" name="miscellaneous" min="0" max="1000" step="1"
+                                value="0" placeholder="50" aria-describedby="miscHelp">
+                            <span class="help-text" id="miscHelp">Any other expenses (snacks, supplies, etc.)</span>
+                        </div>
+                    </fieldset>
+
+                    <!-- Calculator Buttons -->
+                    <div class="calculator-buttons">
+                        <button type="button" id="calculateBtn" class="btn-calculate">Calculate Total</button>
+                        <button type="reset" id="resetBtn" class="btn-reset">Clear All</button>
+                    </div>
+                </form>
+            </section>
+
+            <!-- ========== RESULTS DISPLAY ========== -->
+            <aside class="calculator-results">
+                <h3>Budget Summary</h3>
+
+                <div id="resultsDisplay" class="results-content">
+                    <p class="no-results">Enter your costs and click "Calculate Total" to see your budget breakdown.</p>
+                </div>
+
+                <div id="detailedResults" class="detailed-breakdown">
+                    <h4>Cost Breakdown</h4>
+
+                    <dl class="results-list">
+                        <dt>Event Registration:</dt>
+                        <dd id="eventCostResult">$0.00</dd>
+
+                        <dt>Travel Expenses:</dt>
+                        <dd id="travelCostResult">$0.00</dd>
+
+                        <dt>Accommodation:</dt>
+                        <dd id="accommodationCostResult">$0.00</dd>
+
+                        <dt>Meals & Food:</dt>
+                        <dd id="mealsCostResult">$0.00</dd>
+
+                        <dt>Additional Expenses:</dt>
+                        <dd id="additionalCostResult">$0.00</dd>
+                    </dl>
+
+                    <div class="total-cost">
+                        <strong>Total Estimated Cost:</strong>
+                        <span id="totalCostDisplay" class="total-amount">$0.00</span>
+                    </div>
+
+                    <div class="per-person-cost">
+                        <strong>Cost Per Person:</strong>
+                        <span id="perPersonCost" class="per-person-amount">$0.00</span>
+                    </div>
+
+                    <div class="budget-tips">
+                        <h4>Money-Saving Tips</h4>
+                        <ul>
+                            <li>Book early for early bird discounts (up to 20% off)</li>
+                            <li>Consider group registration for additional savings</li>
+                            <li>Look for student or member discounts</li>
+                            <li>Share accommodation costs with other attendees</li>
+                            <li>Book transportation in advance for better rates</li>
+                        </ul>
+                    </div>
+
+                    <div class="action-buttons">
+                        <a href="registration.html" class="btn-primary">Register Now</a>
+                        <a href="events.html" class="btn-secondary">Browse Events</a>
+                    </div>
+                </div>
+            </aside>
+        </div>
+
+        <!-- Budget Planning Tips -->
+        <section class="budget-tips-section">
+            <h3>Budget Planning Guide</h3>
+
+            <article>
+                <h4>Average Event Costs</h4>
+                <dl>
+                    <dt>Workshop (1-3 days):</dt>
+                    <dd>$150 - $300</dd>
+
+                    <dt>Seminar (2-4 days):</dt>
+                    <dd>$200 - $400</dd>
+
+                    <dt>Conference (3-5 days):</dt>
+                    <dd>$300 - $600</dd>
+
+                    <dt>Accommodation (per night):</dt>
+                    <dd>$80 - $200</dd>
+
+                    <dt>Meals (per day):</dt>
+                    <dd>$40 - $80</dd>
+
+                    <dt>Transportation:</dt>
+                    <dd>$50 - $500 (depending on distance)</dd>
+                </dl>
+            </article>
+
+            <article>
+                <h4>Funding Opportunities</h4>
+                <ul>
+                    <li>University department scholarships and grants</li>
+                    <li>Professional development funds from employers</li>
+                    <li>Student organization sponsorships</li>
+                    <li>Competition and achievement awards</li>
+                    <li>Payment plans and installment options</li>
+                </ul>
+            </article>
+        </section>
+    </main>
+    <!-- ========== END MAIN CONTENT ========== -->
+
+    <!-- ========== FOOTER SECTION ========== -->
+    <footer>
+        <div class="footer-content">
+            <!-- Footer Links -->
+            <section>
+                <h4>Quick Links</h4>
+                <ul>
+                    <li><a href="about.html">About Us</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                    <li><a href="#">Privacy Policy</a></li>
+                    <li><a href="#">Terms of Service</a></li>
+                </ul>
+            </section>
+
+            <!-- Contact Information -->
+            <section>
+                <h4>Contact Information</h4>
+                <address>
+                    <p>Email: <a href="mailto:info@educonnect.com"
+                            title="Email EduConnect Support">info@educonnect.com</a></p>
+                    <p>Phone: <a href="tel:+15551234567" title="Call EduConnect Support">+1 (555) 123-4567</a></p>
+                </address>
+            </section>
+
+            <!-- Social Media -->
+            <section>
+                <h4>Follow Us</h4>
+                <ul>
+                    <li><a href="#" target="_blank" rel="noopener noreferrer" title="Follow us on LinkedIn">LinkedIn</a>
+                    </li>
+                    <li><a href="#" target="_blank" rel="noopener noreferrer" title="Follow us on Facebook">Facebook</a>
+                    </li>
+                    <li><a href="#" target="_blank" rel="noopener noreferrer" title="Follow us on Twitter">Twitter</a>
+                    </li>
+                </ul>
+            </section>
+
+            <!-- Copyright -->
+            <div class="copyright">
+                <p>&copy; 2025 EduConnect. All rights reserved.</p>
+                <p>Last Updated: <time datetime="2026-01-02">January 2, 2026</time></p>
+            </div>
+        </div>
+    </footer>
+    <!-- ========== END FOOTER ========== -->
+
+    <!-- ========== JAVASCRIPT ========== -->
+    <script src="/pages/scripts/budget-calculator.js"></script>
+
+</body>
+
+</html>

@@ -1,0 +1,171 @@
+<!-- CSE211_FinalProject_group[07]_Homepage -->
+<!DOCTYPE html>
+<!--
+STUDENT ASSIGNMENT: Ibrahim Khalid 
+Task: Create index.html (homepage) with full structure, navigation, semantic tags
+Deliverables: Homepage hero section, event cards grid layout, responsive navigation
+Date: January 2, 2026
+-->
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description"
+        content="EduConnect - Educational Event Management Platform for workshops, seminars, and conferences">
+    <meta name="keywords" content="educational events, workshops, seminars, conferences, student events, learning">
+    <meta name="author" content="Ibrahim Khalid">
+    <title>Home - EduConnect</title>
+    <link rel="stylesheet" href="pages/css/index.css">
+
+</head>
+
+<body>
+    <!-- ========== HEADER SECTION ========== -->
+    <header>
+        <div class="logo">
+            <a href="index.html" title="Go to Home Page">
+                <img src="pages/images/logo.png" alt="EduConnect Logo" class="logo-img">
+                <h1>EduConnect</h1>
+            </a>
+        </div>
+        <p class="tagline">Empowering Learning Through Events</p>
+
+        <!-- ========== PRIMARY NAVIGATION ========== -->
+        <nav id="main-navigation">
+            <ul>
+                <li><a href="index.html" class="active">Home</a></li>
+                <li><a href="pages/events.html">Events</a></li>
+                <li><a href="pages/about.html">About Us</a></li>
+                <li><a href="pages/registration.html">Registration</a></li>
+                <li><a href="pages/budget-calculator.html">Budget Calculator</a></li>
+                <li><a href="pages/contact.html">Contact Me</a></li>
+                <li><a href="#" target="_blank">University Page</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- ========== MAIN CONTENT SECTION ========== -->
+    <main>
+        <div class="page-header">
+            <h2>Upcoming Educational Events</h2>
+            <p>Discover workshops, seminars, and conferences designed to enhance your learning experience</p>
+        </div>
+
+        <div class="container">
+            <!-- ========== LEFT COLUMN: EVENT LISTINGS ========== -->
+            <section class="event-listings">
+                <h2 class="sr-only">Event Listings</h2>
+
+                <!-- Event Card 1 -->
+                <article class="event-card">
+                    <img src="pages/images/web-development.png" alt="Web Development Workshop">
+                    <div class="event-content">
+                        <h3>Web Development Bootcamp</h3>
+                        <dl class="event-details">
+                            <dt>Date:</dt>
+                            <dd><time datetime="2026-02-15">February 15, 2026</time></dd>
+                            <dt>Location:</dt>
+                            <dd>Tech Hub, Building A - Room 301</dd>
+                            <dt>Cost:</dt>
+                            <dd>$150</dd>
+                            <dt>Duration:</dt>
+                            <dd>3 days (9 AM - 5 PM)</dd>
+                        </dl>
+                        <p>Intensive hands-on workshop covering HTML5, CSS3, JavaScript, and responsive design.</p>
+                        <a href="pages/events.html" class="btn-primary">View Details</a>
+                    </div>
+                </article>
+
+            </section>
+
+            <!-- ========== RIGHT COLUMN ========== -->
+            <aside class="sidebar">
+                <section class="search-section">
+                    <h3>Search Events</h3>
+                    <form id="searchForm" role="search">
+                        <label for="searchInput" class="sr-only">Search for events</label>
+                        <input type="text" id="searchInput" name="search" placeholder="Search by keyword...">
+                        <button type="submit" class="btn-search">Search</button>
+                    </form>
+                </section>
+
+                <!-- Filter Options -->
+                <section class="filter-section">
+                    <h3>Filter Events</h3>
+                    <form id="filterForm">
+                        <fieldset>
+                            <legend>Event Type</legend>
+                            <div>
+                                <input type="checkbox" id="workshop" name="eventType" value="workshop">
+                                <label for="workshop">Workshops</label>
+                            </div>
+                            <div>
+                                <input type="checkbox" id="seminar" name="eventType" value="seminar">
+                                <label for="seminar">Seminars</label>
+                            </div>
+                            <div>
+                                <input type="checkbox" id="conference" name="eventType" value="conference">
+                                <label for="conference">Conferences</label>
+                            </div>
+                        </fieldset>
+
+                        <fieldset>
+                            <legend>Price Range</legend>
+                            <label for="priceRange">Maximum Price: $<span id="priceValue">500</span></label>
+                            <input type="range" id="priceRange" name="price" min="0" max="500" value="500" step="25">
+                        </fieldset>
+
+                        <fieldset>
+                            <legend>Month</legend>
+                            <label for="monthSelect">Select Month:</label>
+                            <select id="monthSelect" name="month">
+                                <option value="">All Months</option>
+                                <option value="january">January</option>
+                                <option value="february">February</option>
+                                <option value="march">March</option>
+                                <option value="april">April</option>
+                                <option value="may">May</option>
+                                <option value="june">June</option>
+                            </select>
+                        </fieldset>
+
+                        <button type="submit" class="btn-filter">Apply Filters</button>
+                        <button type="reset" class="btn-reset">Clear All</button>
+                    </form>
+                </section>
+                <!-- ========== QUICK LINKS ========== -->
+
+                <section class="quick-links">
+                    <h3>Quick Links</h3>
+                    <ul>
+                        <li><a href="pages/events.html">View All Events</a></li>
+                        <li><a href="pages/registration.html">Register for Event</a></li>
+                        <li><a href="pages/budget-calculator.html">Calculate Budget</a></li>
+                        <li><a href="pages/about.html">About EduConnect</a></li>
+                        <li><a href="pages/contact.html">Contact Support</a></li>
+                    </ul>
+                </section>
+            </aside>
+        </div>
+    </main>
+
+    <!-- ========== FOOTER SECTION ========== -->
+    <footer>
+        <div class="footer-content">
+            <section>
+                <h4>Quick Links</h4>
+                <ul>
+                    <li><a href="pages/about.html">About Us</a></li>
+                    <li><a href="pages/contact.html">Contact</a></li>
+                    <li><a href="#">Privacy Policy</a></li>
+                    <li><a href="#">Terms of Service</a></li>
+                </ul>
+            </section>
+        </div>
+    </footer>
+
+    <script src="pages/scripts/index.js"></script>
+</body>
+
+</html>

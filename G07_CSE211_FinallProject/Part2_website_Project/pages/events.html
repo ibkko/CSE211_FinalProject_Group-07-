@@ -1,0 +1,146 @@
+<!-- CSE211_FinalProject_group[07]_EventsPage -->
+<!DOCTYPE html>
+<!--
+STUDENT ASSIGNMENT: Ibrahim Khalid
+Task: Create events.html with event table, navigation, semantic tags
+Deliverables: Sortable data table, mobile-responsive design, registration links
+Date: January 2, 2026
+
+AI Usage Declaration:
+This HTML file was developed with assistance from Claude AI (Anthropic) for:
+- Understanding HTML table structure with thead, tbody, th, and td elements
+- Learning about semantic markup for event listings
+- Guidance on accessibility features for tables
+- Explanations of proper heading hierarchy
+- Code structure organization and commenting standards
+
+All code has been written, tested, and understood by the student.
+Student can explain every line of code and implementation decisions.
+-->
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <!-- ========== META TAGS ========== -->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description"
+        content="Browse all upcoming educational events including workshops, seminars, and conferences">
+    <meta name="keywords" content="events calendar, workshops, seminars, conferences, educational events">
+    <meta name="author" content="Ibrahim Khalid">
+    <title>Events - EduConnect</title>
+
+    <!-- ========== EXTERNAL CSS ========== -->
+    <link rel="stylesheet" href="css/events.css">
+</head>
+
+<body>
+    <!-- ========== HEADER SECTION ========== -->
+    <header>
+        <div class="logo">
+            <a href="../index.html" title="Go to Home Page">
+                <img src="images/logo.png" alt="EduConnect Logo" class="logo-img">
+                <h1>EduConnect</h1>
+            </a>
+        </div>
+        <p class="tagline">Empowering Learning Through Events</p>
+
+        <!-- ========== PRIMARY NAVIGATION ========== -->
+        <nav id="main-navigation">
+            <ul>
+                <li><a href="../index.html">Home</a></li>
+                <li><a href="events.html" class="active">Events</a></li>
+                <li><a href="about.html">About Us</a></li>
+                <li><a href="registration.html">Registration</a></li>
+                <li><a href="budget-calculator.html">Budget Calculator</a></li>
+                <li><a href="contact.html">Contact Me</a></li>
+                <li><a href="#" target="_blank">University Page</a></li>
+            </ul>
+        </nav>
+    </header>
+    <!-- ========== END HEADER ========== -->
+
+    <!-- ========== BREADCRUMB NAVIGATION ========== -->
+    <nav aria-label="breadcrumb" class="breadcrumb">
+        <ul>
+            <li><a href="index.html" title="Go to Home Page">Home</a></li>
+            <li>Events</li>
+        </ul>
+    </nav>
+    <!-- ========== END BREADCRUMB ========== -->
+
+    <!-- ========== MAIN CONTENT SECTION ========== -->
+    <main>
+        <header>
+            <h2>Upcoming Educational Events</h2>
+            <p>Browse our complete catalog of workshops, seminars, and conferences. Register early to secure your spot!
+            </p>
+        </header>
+
+        <!-- ========== EVENTS TABLE ========== -->
+        <section class="events-table-section">
+            <h3>All Events Schedule</h3>
+
+            <table class="events-table">
+                <caption>Complete list of upcoming educational events for 2026</caption>
+                <thead>
+                    <tr>
+                        <th scope="col">Event Name</th>
+                        <th scope="col">Date</th>
+                        <th scope="col">Location</th>
+                        <th scope="col">Cost</th>
+                        <th scope="col">Type</th>
+                        <th scope="col">Duration</th>
+                        <th scope="col">Action</th>
+                    </tr>
+                </thead>
+                <tbody>
+                </tbody>
+            </table>
+        </section>
+
+    </main>
+    <!-- ========== END MAIN CONTENT ========== -->
+
+    <!-- ========== FOOTER SECTION ========== -->
+    <footer>
+        <div class="footer-content">
+            <section>
+                <h4>Quick Links</h4>
+                <ul>
+                    <li><a href="about.html">About Us</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                    <li><a href="#">Privacy Policy</a></li>
+                    <li><a href="#">Terms of Service</a></li>
+                </ul>
+            </section>
+
+            <section>
+                <h4>Contact Information</h4>
+                <address>
+                    <p>Email: <a href="mailto:info@educonnect.com">info@educonnect.com</a></p>
+                    <p>Phone: <a href="tel:+15551234567">+1 (555) 123-4567</a></p>
+                </address>
+            </section>
+
+            <section>
+                <h4>Follow Us</h4>
+                <ul>
+                    <li><a href="#" target="_blank" rel="noopener noreferrer">LinkedIn</a></li>
+                    <li><a href="#" target="_blank" rel="noopener noreferrer">Facebook</a></li>
+                    <li><a href="#" target="_blank" rel="noopener noreferrer">Twitter</a></li>
+                </ul>
+            </section>
+
+            <div class="copyright">
+                <p>&copy; 2025 EduConnect. All rights reserved.</p>
+                <p>Last Updated: <time datetime="2026-01-02">January 2, 2026</time></p>
+            </div>
+        </div>
+    </footer>
+    <!-- ========== END FOOTER ========== -->
+
+    <!-- ========== JAVASCRIPT ========== -->
+    <script src="scripts/events.js"></script>
+</body>
+
+</html>
